@@ -1,5 +1,5 @@
 {
-    "version": "1.7.0-nightly.20261128",
+    "version": "1.7.0-nightly.20261201",
     "description": "The nightly build of Fenix, a keyboard-first text editor: master, built each night it changed.",
     "homepage": "https://tpedneault.github.io/fenix/",
     "license": "MIT|Apache-2.0",
@@ -10,7 +10,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/tpedneault/fenix/releases/download/nightly/fenix-nightly-x86_64-pc-windows-msvc.zip",
-            "hash": "041099c5181d7fdcc1a7bf0941a5c32731ef81262971eede62d2e68c95a42cf4",
+            "hash": "bee82ca1272c01242880589602574f3c54fd6457bcbf76b962e8eb1a5593eee4",
             "extract_dir": "fenix-nightly-x86_64-pc-windows-msvc"
         }
     },
